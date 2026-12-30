@@ -16,7 +16,7 @@ when no ref was supplied. Do not create or edit workflows unless requested.
 
 ## Important Notes
 
-- When creating or editing agentic workflow files, do not compile them or run `gh aw compile`. Only create or update the Markdown workflow file; compilation is a maintainer action.
+- When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file. Workflow compilation is a maintainer action.
 
 ## Execution and safety
 
